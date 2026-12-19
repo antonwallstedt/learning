@@ -1,4 +1,4 @@
-# Lua Install
+# Learning Lua Fundamentals
 
 For my purposes I will be using Lua 5.1, due to Computer Craft—the intended end-goal of this undertaking—using that version.
 
@@ -10,3 +10,7 @@ But also for it's neat `.mise.toml` per-project overrides:
 [tools]
 lua = "5.1"
 ```
+
+## Source Material
+
+[Programming in Lua (first edition)](https://www.lua.org/pil/contents.html) will be used largely throughout this quest. It's free, written by Lua's chief architect, and will suffice for my purposes.
